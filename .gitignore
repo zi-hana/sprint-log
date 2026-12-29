@@ -1,0 +1,6 @@
+# IntelliJ 설정 폴더
+.idea/
+*.iml
+
+# macOS 가 만드는 파일
+.DS_Store
